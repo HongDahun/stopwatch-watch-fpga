@@ -80,10 +80,10 @@ stopwatch-watch-fpga/
 │   ├── tb_watch_control_unit.v
 │   └── tb_watch_datapath.v
 └── docs/
-    ├── 완료보고서.pdf
-    ├── 발표자료.pptx
-    ├── 일정표.xlsx
-    └── 일지/                       # 4.16~4.20 일일 개발 일지
+    ├── final_report.pdf
+    ├── presentation.pptx
+    ├── schedule.xlsx
+    └── devlog/                       # 4.16~4.20 일일 개발 일지
 ```
 
 ## 기술 스택
